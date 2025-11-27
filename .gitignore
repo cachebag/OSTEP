@@ -1,0 +1,41 @@
+# ---- Rust ----
+/target/
+/Cargo.lock        
+
+# Rust build artifacts
+**/*.rlib
+**/*.rmeta
+
+# Rust tooling
+/.rustfmt.toml
+/.rustc_info.json
+
+# ---- C ----
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Autotools / configure
+/config.log
+/config.status
+/Makefile
+/Makefile.in
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/build/
+
+# ---- General ----
+*.swp
+*.swo
+*.tmp
+*.log
+
+# ---- Binaries ----
+/bin/
+/obj/
+/dist/
